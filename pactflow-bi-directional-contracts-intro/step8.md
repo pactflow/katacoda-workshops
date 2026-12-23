@@ -31,7 +31,7 @@ You should see output similar to this:
 📨 Attempting to publish pact for consumer: pactflow-example-bi-directional-consumer-mountebank against provider: pactflow-example-bi-directional-provider-drift
 ✅ Updated pactflow-example-bi-directional-consumer-mountebank version bcc704d with branch master
 Pact successfully published for pactflow-example-bi-directional-consumer-mountebank version bcc704d and provider pactflow-example-bi-directional-provider-drift.
-View the published pact at https://test.pactflow.io/pacts/provider/pactflow-example-bi-directional-provider-drift/consumer/pactflow-example-bi-directional-consumer-mountebank/version/bcc704d
+View the published pact at https://testdemo.pactflow.io/pacts/provider/pactflow-example-bi-directional-provider-drift/consumer/pactflow-example-bi-directional-consumer-mountebank/version/bcc704d
 Events detected: contract_published, contract_requiring_verification_published, contract_content_changed (first time untagged pact published)
 No enabled webhooks found for the detected events
 Next steps:
