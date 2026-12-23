@@ -95,7 +95,7 @@ Reset our change `git reset --hard main`{{execute}}
 
 VERIFICATION RESULTS
 --------------------
-1. https://test.pactflow.io/contracts/bi-directional/provider/pactflow-example-bi-directional-provider-drift/version/309a813/consumer/pactflow-example-bi-directional-consumer-mountebank/version/7cbbcd8/cross-contract-verification-results (failure)
+1. https://testdemo.pactflow.io/contracts/bi-directional/provider/pactflow-example-bi-directional-provider-drift/version/309a813/consumer/pactflow-example-bi-directional-consumer-mountebank/version/7cbbcd8/cross-contract-verification-results (failure)
 
 
 The cross contract comparison between the pact for one of the versions of pactflow-example-bi-directional-consumer-mountebank currently in production (7cbbcd8) and the oas for version 309a813 of pactflow-example-bi-directional-provider-drift failed
@@ -162,7 +162,7 @@ Change directories into your consumer project: `cd /root/example-bi-directional-
 
 VERIFICATION RESULTS
 --------------------
-1. https://test.pactflow.io/contracts/bi-directional/provider/pactflow-example-bi-directional-provider-drift/version/309a813/consumer/pactflow-example-bi-directional-consumer-mountebank/version/7cbbcd8/cross-contract-verification-results (failure)
+1. https://testdemo.pactflow.io/contracts/bi-directional/provider/pactflow-example-bi-directional-provider-drift/version/309a813/consumer/pactflow-example-bi-directional-consumer-mountebank/version/7cbbcd8/cross-contract-verification-results (failure)
 
 
 The cross contract comparison between the pact for one of the versions of pactflow-example-bi-directional-consumer-mountebank currently in production (7cbbcd8) and the oas for version 309a813 of pactflow-example-bi-directional-provider-drift failed
