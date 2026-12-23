@@ -26,12 +26,4 @@ Read more about [branches](https://docs.pact.io/pact_broker/branches/) in Pact.
 When an application version is deployed or released, we use the `record-deployment` or `record-release` commands provided by the Pact Broker CLI to indicate which environment an application is in at any given time.
 ## Don't have a PactFlow account?
 
-If you don't have a PactFlow account, you can publish a [test broker](https://test.pactflow.io) that uses the [open source pact broker](https://github.com/pact-foundation/pact_broker/).
-
-```
-export PACT_BROKER_BASE_URL=https://test.pactflow.io
-export PACT_BROKER_USERNAME=dXfltyFMgNOFZAxr8io9wJ37iUpY42M
-export PACT_BROKER_PASSWORD=O5AIZWxelWbLvqMd8PkAVycBJh2Psyg1
-```{{execute}}
-
-The account is protected using basic auth. Use the username `dXfltyFMgNOFZAxr8io9wJ37iUpY42M`, and password `O5AIZWxelWbLvqMd8PkAVycBJh2Psyg1` to view the pacts.
+If you don't have a PactFlow account, create a [free PactFlow trial account](https://pactflow.io/try-for-free/), then create a read/write API token in your workspace settings and use your workspace URL and token in the exports above.
